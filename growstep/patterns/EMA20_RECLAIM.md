@@ -51,7 +51,7 @@ momentum before the stock becomes extended.
 
 ## 5. Volume Confirmation
 
-- Minimum relative volume: 1.5x
+- Minimum relative volume: 1.8x
 - Compare against previous 20 daily sessions.
 - Strong candle close is preferred.
 
